@@ -12,7 +12,7 @@ const adminRoutes = require('./routes/admin');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-mongoose.connect('mongodb+srv://rishi123:Folafa55@cluster1.kkasqtx.mongodb.net/examPortal')
+mongoose.connect('mongodb+srv://ahana70:base2145@cluster1.v4qjxdy.mongodb.net/examPortal')
   .then(() => console.log('✅ MongoDB connected'))
   .catch(err => console.error('❌ MongoDB connection error:', err));
 
